@@ -1,0 +1,309 @@
+@import url("fonts/roboto.css");
+
+/* Material Design 3 (Material You) — dark, green seed */
+:root {
+  --md-primary: #9ddc8f;
+  --md-on-primary: #0c3b10;
+  --md-primary-container: #245226;
+  --md-on-primary-container: #b9f2ac;
+  --md-secondary: #b6ccae;
+  --md-on-secondary: #223421;
+  --md-secondary-container: #34462f;
+  --md-on-secondary-container: #d2e8c9;
+  --md-tertiary-container: #1f4a4c;
+  --md-on-tertiary-container: #b7e6e6;
+  --md-surface: #0f1310;
+  --md-surface-container-lowest: #0a0e0a;
+  --md-surface-container-low: #171c16;
+  --md-surface-container: #1b211b;
+  --md-surface-container-high: #262c25;
+  --md-surface-container-highest: #313730;
+  --md-on-surface: #e2e4dc;
+  --md-on-surface-variant: #c0c9b9;
+  --md-outline: #8b9585;
+  --md-outline-variant: #414a3f;
+  --md-error: #ffb4ab;
+  --elev1: 0 1px 2px rgba(0,0,0,.3), 0 1px 3px 1px rgba(0,0,0,.15);
+  --elev2: 0 1px 2px rgba(0,0,0,.3), 0 2px 6px 2px rgba(0,0,0,.12);
+  --elev3: 0 4px 8px 3px rgba(0,0,0,.15), 0 1px 3px rgba(0,0,0,.3);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+h1, h2, h3, h4, .mw-heading { scroll-margin-top: 78px; }
+
+body {
+  margin: 0;
+  background: var(--md-surface);
+  color: var(--md-on-surface);
+  font-family: Roboto, "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--md-primary-container); color: var(--md-on-primary-container); }
+
+a { color: var(--md-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+:focus-visible { outline: 2px solid var(--md-primary); outline-offset: 2px; border-radius: 4px; }
+
+/* Ripple + state layers */
+.ripple { position: relative; overflow: hidden; }
+.ripple-wave {
+  position: absolute; border-radius: 50%; background: currentColor; opacity: .22;
+  transform: scale(0); pointer-events: none; animation: md-ripple .6s ease-out;
+}
+@keyframes md-ripple { to { transform: scale(1); opacity: 0; } }
+
+/* Top app bar */
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; gap: 12px;
+  height: 64px; padding: 0 16px;
+  background: var(--md-surface-container);
+  box-shadow: var(--elev1);
+}
+.brand {
+  display: flex; align-items: center; gap: 10px; flex: 0 0 auto;
+  font-size: 20px; font-weight: 500; letter-spacing: .2px;
+  color: var(--md-on-surface); text-decoration: none; white-space: nowrap;
+}
+.brand:hover { text-decoration: none; }
+.brand .logo { width: 34px; height: 34px; border-radius: 8px; image-rendering: pixelated; }
+
+/* Filled text field (search) */
+.md-field, .search {
+  width: 100%; height: 48px; padding: 0 16px;
+  font: inherit; font-size: 15px;
+  border-radius: 12px; border: 1px solid transparent;
+  background: var(--md-surface-container-high); color: var(--md-on-surface);
+  outline: none; transition: border-color .15s, background .15s;
+}
+.md-field::placeholder, .search::placeholder { color: var(--md-on-surface-variant); }
+.md-field:focus, .search:focus {
+  border-color: var(--md-primary);
+  background: var(--md-surface-container-highest);
+}
+
+/* Buttons / chips */
+.md-btn, .season-btn, #dl {
+  position: relative; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 40px; padding: 0 20px; border: 1px solid var(--md-outline);
+  border-radius: 20px; background: transparent; color: var(--md-on-surface-variant);
+  font: inherit; font-weight: 500; font-size: 14px; letter-spacing: .2px;
+  cursor: pointer; transition: background .15s, box-shadow .15s, border-color .15s, color .15s;
+}
+.md-btn:hover, .season-btn:hover, #dl:hover { background: var(--md-surface-container-high); box-shadow: var(--elev1); }
+.md-btn:active, .season-btn:active, #dl:active { box-shadow: none; }
+.season-btn.active, .md-btn.filled {
+  background: var(--md-secondary-container); color: var(--md-on-secondary-container);
+  border-color: transparent;
+}
+.md-btn.primary { background: var(--md-primary); color: var(--md-on-primary); border-color: transparent; }
+.md-btn.tonal { background: var(--md-secondary-container); color: var(--md-on-secondary-container); border-color: transparent; }
+
+/* Cards / surfaces */
+.article {
+  width: calc(100% - 24px); max-width: 1600px; margin: 12px auto; padding: 28px 34px;
+  background: var(--md-surface-container-low);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: 28px;
+}
+.pagetitle { margin: 0 0 4px; font-size: 30px; font-weight: 400; letter-spacing: 0; }
+h2 { font-size: 22px; font-weight: 500; margin: 34px 0 12px; }
+
+/* Comfortable measure for prose, tables keep the full width. */
+.mw-parser-output > p,
+.mw-parser-output > ul,
+.mw-parser-output > ol,
+.mw-parser-output > dl { max-width: 105ch; }
+
+@media (max-width: 720px) {
+  .article {
+    width: 100%; margin: 0; padding: 18px 14px;
+    border: 0; border-radius: 0;
+  }
+  .pagetitle { font-size: 24px; }
+  .mw-parser-output > p,
+  .mw-parser-output > ul,
+  .mw-parser-output > ol,
+  .mw-parser-output > dl { max-width: none; }
+}
+
+/* Chips */
+.chip, .legend span {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px; border-radius: 16px;
+  border: 1px solid var(--md-outline-variant);
+  background: var(--md-surface-container-high);
+  color: var(--md-on-surface-variant); font-size: 13px;
+}
+.legend { display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; color: var(--md-on-surface-variant); margin: 12px 0; }
+.legend img { width: 18px; height: 18px; object-fit: contain; }
+
+/* Data tables */
+table.wikitable, table.roundedborder, table.data-table, .croptable {
+  width: 100%; border-collapse: collapse; margin: 12px 0;
+  font-size: 14px;
+}
+table.wikitable th, table.wikitable td,
+table.roundedborder th, table.roundedborder td,
+table.data-table th, table.data-table td,
+.croptable th, .croptable td {
+  border: none; border-bottom: 1px solid var(--md-outline-variant);
+  padding: 10px 14px; text-align: left;
+  vertical-align: middle;
+}
+table.wikitable > tbody > tr > th,
+table.roundedborder > tbody > tr > th,
+table.data-table > tbody > tr > th,
+.croptable th {
+  background: var(--md-surface-container-high); color: var(--md-on-surface-variant);
+  font-weight: 500; font-size: 13px;
+}
+table.wikitable > tbody > tr:nth-child(even) > td,
+table.data-table > tbody > tr:nth-child(even) > td { background: rgba(255, 255, 255, .022); }
+table.wikitable > tbody > tr:hover > td,
+table.data-table > tbody > tr:hover > td { background: var(--md-surface-container); }
+.croptable {
+  border: 1px solid var(--md-outline-variant); border-radius: 14px; overflow: hidden;
+}
+.croptable td.c { text-align: center; }
+.croptable tr.today td {
+  background: color-mix(in srgb, var(--md-primary) 16%, var(--md-surface-container-low));
+  font-weight: 500;
+}
+.croptable img { width: 22px; height: 22px; object-fit: contain; vertical-align: middle; }
+table.wikitable img, table.roundedborder img,
+table.data-table img { max-width: 100%; height: auto; vertical-align: middle; }
+/* Without MediaWiki's Common.css the browser default figure margins (40px on
+   each side) collapse narrow table cells to zero width. */
+table figure, #infoboxborder figure { margin: 0; }
+table figcaption { font-size: 12px; color: var(--md-on-surface-variant); }
+
+/* Scrollable table cards: wide wiki tables stay inside the page. */
+.tablewrap {
+  position: relative;
+  margin: 16px 0;
+  border: 1px solid var(--md-outline-variant);
+  border-radius: 14px;
+  background: var(--md-surface-container-lowest);
+  overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--md-outline-variant) transparent;
+}
+.tablewrap::-webkit-scrollbar { height: 10px; }
+.tablewrap::-webkit-scrollbar-track { background: transparent; }
+.tablewrap::-webkit-scrollbar-thumb {
+  background: var(--md-outline-variant); border-radius: 10px;
+  border: 2px solid var(--md-surface-container-lowest);
+}
+.tablewrap::-webkit-scrollbar-thumb:hover { background: var(--md-outline); }
+.tablewrap > table,
+.tablewrap > .croptable {
+  margin: 0; border: 0; border-radius: 0;
+  min-width: 100%;
+}
+.tablewrap > table > tbody > tr:last-child > td { border-bottom: 0; }
+
+/* Fixed-width wiki overlays (map + marker, collection grids, in-game calendar).
+   On phones they scroll sideways instead of pushing the whole page wide. */
+.mw-parser-output .mapcontainer,
+.mw-parser-output .calendar,
+.mw-parser-output #outerfishdiv,
+.mw-parser-output #outercookingdiv,
+.mw-parser-output #outeritemsshippeddiv,
+.mw-parser-output #outermineraldiv,
+.mw-parser-output #outerartifactdiv {
+  max-width: 100%;
+  overflow-x: auto; overflow-y: hidden;
+}
+.mw-parser-output .mapcontainer { border-radius: 12px; }
+/* These overlays rely on fixed pixel coordinates, so their images must keep
+   their natural size (global responsive images would break the alignment). */
+.mw-parser-output .mapcontainer img,
+.mw-parser-output .calendar img,
+.mw-parser-output #outerfishdiv img,
+.mw-parser-output #outercookingdiv img,
+.mw-parser-output #outeritemsshippeddiv img,
+.mw-parser-output #outermineraldiv img,
+.mw-parser-output #outerartifactdiv img {
+  max-width: none; height: auto;
+}
+
+/* Long code/paths in reference notes must wrap instead of widening the page. */
+.mw-parser-output samp,
+.mw-parser-output .reference-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Collapsible wiki tables (mw-collapsible) */
+.tbl-head { cursor: pointer; user-select: none; }
+.tbl-head > th { transition: background .15s; }
+.tbl-head:hover > th { background: var(--md-surface-container-highest); }
+.tbl-toggle {
+  float: right; display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; margin: -4px -6px -4px 10px; padding: 0;
+  border: 0; border-radius: 50%; background: transparent;
+  color: var(--md-on-surface-variant); cursor: pointer;
+}
+.tbl-toggle svg { transition: transform .2s; }
+.tbl-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+.tbl-head:hover .tbl-toggle { background: var(--md-surface-container); color: var(--md-on-surface); }
+
+/* Bottom navbox template */
+#navbox {
+  width: 100%; margin: 26px 0 0; border: 0; border-top: 1px solid var(--md-outline-variant);
+  background: transparent; font-size: 13px;
+}
+#navbox th, #navbox td {
+  border: 0; padding: 5px 10px; background: transparent;
+}
+#navbox > tbody > tr > th {
+  background: transparent; color: var(--md-on-surface-variant);
+  font-size: 12px; text-transform: uppercase; letter-spacing: .6px;
+}
+#navbox a { color: var(--md-primary); }
+#navbox a:hover { color: var(--md-on-surface); }
+
+/* Infobox */
+#infoboxborder {
+  float: right; width: 300px; margin: 0 0 16px 20px;
+  border: 1px solid var(--md-outline-variant); border-radius: 16px;
+  background: var(--md-surface-container); overflow: hidden; font-size: 14px;
+}
+#infoboxtable { width: 100%; border-collapse: collapse; }
+#infoboxheader {
+  background: var(--md-surface-container-highest); color: var(--md-on-surface);
+  font-weight: 500; font-size: 16px; padding: 10px;
+}
+#infoboxsection { background: var(--md-surface-container-high); color: var(--md-on-surface-variant); font-weight: 500; }
+#infoboxdetail { padding: 4px 10px; }
+
+/* Page list (all.html) */
+.pagelist { columns: 2 240px; list-style: none; padding: 0; }
+.pagelist li { margin: 2px 0; }
+
+.foot { text-align: center; font-size: 12px; color: var(--md-on-surface-variant); padding: 24px; }
+.foot a { color: var(--md-on-surface-variant); }
+
+img { max-width: 100%; height: auto; }
+
+/* Phones: stack the infobox and tighten dense tables. */
+@media (max-width: 720px) {
+  #infoboxborder {
+    float: none; width: auto; margin: 0 0 18px;
+  }
+  table.wikitable th, table.wikitable td,
+  table.roundedborder th, table.roundedborder td,
+  table.data-table th, table.data-table td,
+  .croptable th, .croptable td { padding: 8px 10px; }
+  .tablewrap { margin: 12px 0; border-radius: 12px; }
+}

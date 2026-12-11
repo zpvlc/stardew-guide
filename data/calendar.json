@@ -1,0 +1,1166 @@
+{
+ "seasons": {
+  "spring": {
+   "name": "Весна",
+   "length": 28,
+   "festivals": [
+    {
+     "days": [
+      13,
+      13
+     ],
+     "raw": "13",
+     "name": "Яичный фестиваль",
+     "page": "Яичный фестиваль",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 268
+    },
+    {
+     "days": [
+      15,
+      17
+     ],
+     "raw": "15—17",
+     "name": "Пустынный фестиваль",
+     "page": "Фестиваль пустыни",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 2340
+    },
+    {
+     "days": [
+      24,
+      24
+     ],
+     "raw": "24",
+     "name": "Цветочные танцы",
+     "page": "Цветочные танцы",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 430
+    }
+   ],
+   "other": [
+    {
+     "days": [
+      15,
+      18
+     ],
+     "raw": "15—18",
+     "text": "Сезон морошки",
+     "page": "Морошка",
+     "img": "26bc1af7216e_Salmonberry.png",
+     "pageid": 452
+    },
+    {
+     "days": [
+      17,
+      17
+     ],
+     "raw": "17",
+     "text": "Радуга и Шляпа лепрекона",
+     "page": "Шляпа лепрекона",
+     "img": "5cbeef2428a8_Leprechaun_Hat.png",
+     "pageid": 2580
+    }
+   ],
+   "birthdays": [
+    {
+     "day": 4,
+     "raw": "04",
+     "npc": "Кент",
+     "page": "Кент",
+     "img": "454bdc1e5ebd_Kent_Icon.png",
+     "pageid": 306
+    },
+    {
+     "day": 7,
+     "raw": "07",
+     "npc": "Льюис",
+     "page": "Льюис",
+     "img": "826f830bbd8f_Lewis_Icon.png",
+     "pageid": 307
+    },
+    {
+     "day": 10,
+     "raw": "10",
+     "npc": "Винсент",
+     "page": "Винсент",
+     "img": "7a85b1891b4f_Vincent_Icon.png",
+     "pageid": 309
+    },
+    {
+     "day": 14,
+     "raw": "14",
+     "npc": "Хэйли",
+     "page": "Хэйли",
+     "img": "b3e579738351_Haley_Icon.png",
+     "pageid": 174
+    },
+    {
+     "day": 18,
+     "raw": "18",
+     "npc": "Пэм",
+     "page": "Пэм",
+     "img": "8aa04e99f433_Pam_Icon.png",
+     "pageid": 310
+    },
+    {
+     "day": 20,
+     "raw": "20",
+     "npc": "Шейн",
+     "page": "Шейн",
+     "img": "986ee9edc6bb_Shane_Icon.png",
+     "pageid": 171
+    },
+    {
+     "day": 26,
+     "raw": "26",
+     "npc": "Пьер",
+     "page": "Пьер",
+     "img": "3440fee99907_Pierre_Icon.png",
+     "pageid": 315
+    },
+    {
+     "day": 27,
+     "raw": "27",
+     "npc": "Эмили",
+     "page": "Эмили",
+     "img": "fbb95d532355_Emily_Icon.png",
+     "pageid": 173
+    }
+   ],
+   "bookseller": {
+    "name": "Продавец книг",
+    "page": "Продавец книг",
+    "days": [
+     11,
+     12,
+     21,
+     22,
+     25
+    ],
+    "img": "38c048c7726d_24px-Bookseller_Icon.png",
+    "pageid": 2351
+   }
+  },
+  "summer": {
+   "name": "Лето",
+   "length": 28,
+   "festivals": [
+    {
+     "days": [
+      11,
+      11
+     ],
+     "raw": "11",
+     "name": "Луау",
+     "page": "Луау",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 431
+    },
+    {
+     "days": [
+      20,
+      21
+     ],
+     "raw": "20—21",
+     "name": "Форелевый турнир",
+     "page": "Форелевый турнир",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 2341
+    },
+    {
+     "days": [
+      28,
+      28
+     ],
+     "raw": "28",
+     "name": "Танец полуночных медуз",
+     "page": "Танец полуночных медуз",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 432
+    }
+   ],
+   "other": [
+    {
+     "days": [
+      12,
+      14
+     ],
+     "raw": "12—14",
+     "text": "Большое количество собираемых предметов на пляже",
+     "page": "Собирательство",
+     "img": "bd4d0d46c9ed_24px-Botanist.png",
+     "pageid": 409
+    },
+    {
+     "days": [
+      3,
+      3
+     ],
+     "raw": "3",
+     "year": 1,
+     "text": "Землетрясение (ночь со 2 на 3), только 1-й год",
+     "page": null,
+     "img": null,
+     "pageid": null
+    }
+   ],
+   "birthdays": [
+    {
+     "day": 4,
+     "raw": "04",
+     "npc": "Джас",
+     "page": "Джас",
+     "img": "9bc0274d8cf9_Jas_Icon.png",
+     "pageid": 272
+    },
+    {
+     "day": 8,
+     "raw": "08",
+     "npc": "Гас",
+     "page": "Гас",
+     "img": "c52b40613ed8_Gus_Icon.png",
+     "pageid": 271
+    },
+    {
+     "day": 10,
+     "raw": "10",
+     "npc": "Мару",
+     "page": "Мару",
+     "img": "595d2a2fc560_Maru_Icon.png",
+     "pageid": 175
+    },
+    {
+     "day": 13,
+     "raw": "13",
+     "npc": "Алекс",
+     "page": "Алекс",
+     "img": "bcf984650275_Alex_Icon.png",
+     "pageid": 162
+    },
+    {
+     "day": 17,
+     "raw": "17",
+     "npc": "Сэм",
+     "page": "Сэм",
+     "img": "a4b3d502b195_Sam_Icon.png",
+     "pageid": 169
+    },
+    {
+     "day": 19,
+     "raw": "19",
+     "npc": "Деметриус",
+     "page": "Деметриус",
+     "img": "d8ef704a6ae4_Demetrius_Icon.png",
+     "pageid": 265
+    },
+    {
+     "day": 22,
+     "raw": "22",
+     "npc": "Дварф",
+     "page": "Дварф",
+     "img": "f710b24b18d1_Dwarf_Icon.png",
+     "pageid": 266
+    },
+    {
+     "day": 24,
+     "raw": "24",
+     "npc": "Вилли",
+     "page": "Вилли",
+     "img": "5f24280841ce_Willy_Icon.png",
+     "pageid": 312
+    },
+    {
+     "day": 26,
+     "raw": "26",
+     "npc": "Лео",
+     "page": "Лео",
+     "img": "af44ff460e34_Leo_Icon.png",
+     "pageid": 1818
+    }
+   ],
+   "bookseller": {
+    "name": "Продавец книг",
+    "page": "Продавец книг",
+    "days": [
+     9,
+     12,
+     18,
+     25,
+     27
+    ],
+    "img": "38c048c7726d_24px-Bookseller_Icon.png",
+    "pageid": 2351
+   }
+  },
+  "fall": {
+   "name": "Осень",
+   "length": 28,
+   "festivals": [
+    {
+     "days": [
+      16,
+      16
+     ],
+     "raw": "16",
+     "name": "Ярмарка долины Стардью",
+     "page": "Ярмарка долины Стардью",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 500
+    },
+    {
+     "days": [
+      27,
+      27
+     ],
+     "raw": "27",
+     "name": "День всех духов",
+     "page": "День всех духов",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 449
+    }
+   ],
+   "other": [
+    {
+     "days": [
+      8,
+      11
+     ],
+     "raw": "8—11",
+     "text": "Ежевичный сезон",
+     "page": "Ежевика",
+     "img": "7e70e739621f_Blackberry.png",
+     "pageid": 683
+    }
+   ],
+   "birthdays": [
+    {
+     "day": 2,
+     "raw": "02",
+     "npc": "Пенни",
+     "page": "Пенни",
+     "img": "0e536e3f1c66_Penny_Icon.png",
+     "pageid": 176
+    },
+    {
+     "day": 5,
+     "raw": "05",
+     "npc": "Эллиот",
+     "page": "Эллиот",
+     "img": "fde7395337b3_Elliott_Icon.png",
+     "pageid": 165
+    },
+    {
+     "day": 11,
+     "raw": "11",
+     "npc": "Джоди",
+     "page": "Джоди",
+     "img": "c598e5168896_Jodi_Icon.png",
+     "pageid": 273
+    },
+    {
+     "day": 13,
+     "raw": "13",
+     "npc": "Абигейл",
+     "page": "Абигейл",
+     "img": "2ea8b3747c00_Abigail_Icon.png",
+     "pageid": 172
+    },
+    {
+     "day": 15,
+     "raw": "15",
+     "npc": "Сэнди",
+     "page": "Сэнди",
+     "img": "100e329ae2d2_Sandy_Icon.png",
+     "pageid": 311
+    },
+    {
+     "day": 18,
+     "raw": "18",
+     "npc": "Марни",
+     "page": "Марни",
+     "img": "591235f08ee3_Marnie_Icon.png",
+     "pageid": 313
+    },
+    {
+     "day": 21,
+     "raw": "21",
+     "npc": "Робин",
+     "page": "Робин",
+     "img": "8fa1f3593a77_Robin_Icon.png",
+     "pageid": 314
+    },
+    {
+     "day": 24,
+     "raw": "24",
+     "npc": "Джордж",
+     "page": "Джордж",
+     "img": "9dcf4c94d10c_George_Icon.png",
+     "pageid": 270
+    }
+   ],
+   "bookseller": {
+    "name": "Продавец книг",
+    "page": "Продавец книг",
+    "days": [
+     4,
+     7,
+     8,
+     9,
+     12,
+     19,
+     22,
+     25
+    ],
+    "img": "38c048c7726d_24px-Bookseller_Icon.png",
+    "pageid": 2351
+   }
+  },
+  "winter": {
+   "name": "Зима",
+   "length": 28,
+   "festivals": [
+    {
+     "days": [
+      8,
+      8
+     ],
+     "raw": "08",
+     "name": "Ледовый праздник",
+     "page": "Ледовый праздник",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 492
+    },
+    {
+     "days": [
+      12,
+      13
+     ],
+     "raw": "12—13",
+     "name": "Кальмарофест",
+     "page": "Кальмарофест",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 2342
+    },
+    {
+     "days": [
+      15,
+      17
+     ],
+     "raw": "15—17",
+     "name": "Ночной рынок",
+     "page": "Ночной рынок",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 1485
+    },
+    {
+     "days": [
+      25,
+      25
+     ],
+     "raw": "25",
+     "name": "Пир Зимней звезды",
+     "page": "Пир Зимней звезды",
+     "img": "73f9dacda362_Calendar_Flag_Anim.gif",
+     "pageid": 448
+    }
+   ],
+   "other": [],
+   "birthdays": [
+    {
+     "day": 1,
+     "raw": "01",
+     "npc": "Кробус",
+     "page": "Кробус",
+     "img": "60ba7c23728c_Krobus_Icon.png",
+     "pageid": 305
+    },
+    {
+     "day": 3,
+     "raw": "03",
+     "npc": "Линус",
+     "page": "Линус",
+     "img": "4d482a9725fe_Linus_Icon.png",
+     "pageid": 308
+    },
+    {
+     "day": 7,
+     "raw": "07",
+     "npc": "Кэролайн",
+     "page": "Кэролайн",
+     "img": "901972ce4d6c_Caroline_Icon.png",
+     "pageid": 261
+    },
+    {
+     "day": 10,
+     "raw": "10",
+     "npc": "Себастиан",
+     "page": "Себастиан",
+     "img": "df224c8a9744_Sebastian_Icon.png",
+     "pageid": 170
+    },
+    {
+     "day": 14,
+     "raw": "14",
+     "npc": "Харви",
+     "page": "Харви",
+     "img": "b17462d0e681_Harvey_Icon.png",
+     "pageid": 168
+    },
+    {
+     "day": 17,
+     "raw": "17",
+     "npc": "Волшебник",
+     "page": "Волшебник",
+     "img": "564f58a1533a_Wizard_Icon.png",
+     "pageid": 264
+    },
+    {
+     "day": 20,
+     "raw": "20",
+     "npc": "Эвелин",
+     "page": "Эвелин",
+     "img": "b673beae5c3f_Evelyn_Icon.png",
+     "pageid": 267
+    },
+    {
+     "day": 23,
+     "raw": "23",
+     "npc": "Лея",
+     "page": "Лея",
+     "img": "970d8fd334b5_Leah_Icon.png",
+     "pageid": 160
+    },
+    {
+     "day": 26,
+     "raw": "26",
+     "npc": "Клинт",
+     "page": "Клинт",
+     "img": "e5f3e9823884_Clint_Icon.png",
+     "pageid": 262
+    }
+   ],
+   "bookseller": {
+    "name": "Продавец книг",
+    "page": "Продавец книг",
+    "days": [
+     5,
+     11,
+     12,
+     19,
+     22,
+     24
+    ],
+    "img": "38c048c7726d_24px-Bookseller_Icon.png",
+    "pageid": 2351
+   }
+  }
+ },
+ "weekly": [
+  {
+   "name": "Странствующая торговка",
+   "page": "Странствующая торговка",
+   "weekdays": [
+    "Пятница",
+    "Воскресенье"
+   ],
+   "days": [
+    5,
+    7,
+    12,
+    14,
+    19,
+    21,
+    26,
+    28
+   ],
+   "img": "b575e6d21b35_Traveling_Cart_Icon.png",
+   "pageid": 442
+  }
+ ],
+ "crops": {
+  "spring": [
+   {
+    "name": "Картофель",
+    "multi": false,
+    "growth_days": 6,
+    "regrow_days": null,
+    "max_harvests": 4,
+    "seed_price": 50,
+    "sell_price": 80,
+    "img": "071c0ddfa4b4_24px-Potato.png",
+    "page": "Картофель",
+    "last_plant_day": 23,
+    "pageid": 489
+   },
+   {
+    "name": "Кудрявая капуста",
+    "multi": false,
+    "growth_days": 6,
+    "regrow_days": null,
+    "max_harvests": 4,
+    "seed_price": 70,
+    "sell_price": 110,
+    "img": "bec8c213ff9a_24px-Kale.png",
+    "page": "Кудрявая капуста",
+    "last_plant_day": 23,
+    "pageid": 503
+   },
+   {
+    "name": "Неочищенный рис",
+    "multi": false,
+    "growth_days": 3,
+    "regrow_days": null,
+    "max_harvests": 4,
+    "seed_price": 40,
+    "sell_price": 30,
+    "img": "43cfbc8a8256_24px-Unmilled_Rice.png",
+    "page": "Неочищенный рис",
+    "last_plant_day": 26,
+    "pageid": 1706
+   },
+   {
+    "name": "Пастернак",
+    "multi": false,
+    "growth_days": 4,
+    "regrow_days": null,
+    "max_harvests": 6,
+    "seed_price": 20,
+    "sell_price": 35,
+    "img": "4827ffffb344_24px-Parsnip.png",
+    "page": "Пастернак",
+    "last_plant_day": 25,
+    "pageid": 477
+   },
+   {
+    "name": "Ревень",
+    "multi": false,
+    "growth_days": 13,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 100,
+    "sell_price": 220,
+    "img": "7e7a10a8860d_24px-Rhubarb.png",
+    "page": "Ревень",
+    "last_plant_day": 16,
+    "pageid": 504
+   },
+   {
+    "name": "Синий яркоцвет",
+    "multi": false,
+    "growth_days": 7,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 30,
+    "sell_price": 50,
+    "img": "178fc235da99_24px-Blue_Jazz.png",
+    "page": "Синий яркоцвет",
+    "last_plant_day": 22,
+    "pageid": 403
+   },
+   {
+    "name": "Тюльпан",
+    "multi": false,
+    "growth_days": 6,
+    "regrow_days": null,
+    "max_harvests": 4,
+    "seed_price": 20,
+    "sell_price": 30,
+    "img": "b84e878b2710_24px-Tulip.png",
+    "page": "Тюльпан",
+    "last_plant_day": 23,
+    "pageid": 404
+   },
+   {
+    "name": "Цветная капуста",
+    "multi": false,
+    "growth_days": 12,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 80,
+    "sell_price": 175,
+    "img": "f8f145b3f2c0_24px-Cauliflower.png",
+    "page": "Цветная капуста",
+    "last_plant_day": 17,
+    "pageid": 486
+   },
+   {
+    "name": "Чеснок",
+    "multi": false,
+    "growth_days": 4,
+    "regrow_days": null,
+    "max_harvests": 6,
+    "seed_price": 40,
+    "sell_price": 60,
+    "img": "504a4a7cf72e_24px-Garlic.png",
+    "page": "Чеснок",
+    "last_plant_day": 25,
+    "from_year": 2,
+    "pageid": 501
+   },
+   {
+    "name": "Морковь",
+    "multi": false,
+    "growth_days": 3,
+    "regrow_days": null,
+    "max_harvests": 9,
+    "seed_price": null,
+    "sell_price": 35,
+    "img": "6bb0ddd6f232_24px-Carrot.png",
+    "page": "Морковь",
+    "last_plant_day": 26,
+    "pageid": 2354
+   },
+   {
+    "name": "Кофейное зерно",
+    "multi": true,
+    "growth_days": 10,
+    "regrow_days": 2,
+    "max_harvests": 9,
+    "seed_price": 2500,
+    "sell_price": 15,
+    "img": "e15a1a1629e6_24px-Coffee_Bean.png",
+    "page": "Кофейное зерно",
+    "last_plant_day": 19,
+    "pageid": 698
+   },
+   {
+    "name": "Зеленая фасоль",
+    "multi": true,
+    "growth_days": 10,
+    "regrow_days": 3,
+    "max_harvests": 6,
+    "seed_price": 60,
+    "sell_price": 40,
+    "img": "a19490db020c_24px-Green_Bean.png",
+    "page": "Зеленая фасоль",
+    "last_plant_day": 19,
+    "pageid": 485
+   },
+   {
+    "name": "Клубника",
+    "multi": true,
+    "growth_days": 8,
+    "regrow_days": 4,
+    "max_harvests": 5,
+    "seed_price": 100,
+    "sell_price": 120,
+    "img": "d9742d93eefd_24px-Strawberry.png",
+    "page": "Клубника",
+    "last_plant_day": 21,
+    "pageid": 491
+   }
+  ],
+  "summer": [
+   {
+    "name": "Дыня",
+    "multi": false,
+    "growth_days": 12,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 80,
+    "sell_price": 250,
+    "img": "49e04023652b_24px-Melon.png",
+    "page": "Дыня",
+    "last_plant_day": 17,
+    "pageid": 505
+   },
+   {
+    "name": "Карамбола",
+    "multi": false,
+    "growth_days": 13,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 400,
+    "sell_price": 750,
+    "img": "24e3d4771269_24px-Starfruit.png",
+    "page": "Карамбола",
+    "last_plant_day": 16,
+    "pageid": 514
+   },
+   {
+    "name": "Красная капуста",
+    "multi": false,
+    "growth_days": 9,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 100,
+    "sell_price": 260,
+    "img": "976111576cdb_24px-Red_Cabbage.png",
+    "page": "Красная капуста",
+    "last_plant_day": 20,
+    "from_year": 2,
+    "pageid": 513
+   },
+   {
+    "name": "Летний блестник",
+    "multi": false,
+    "growth_days": 8,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 50,
+    "sell_price": 90,
+    "img": "c336af2cb239_24px-Summer_Spangle.png",
+    "page": "Летний блестник",
+    "last_plant_day": 21,
+    "pageid": 405
+   },
+   {
+    "name": "Мак",
+    "multi": false,
+    "growth_days": 7,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 100,
+    "sell_price": 140,
+    "img": "a8597559edf8_24px-Poppy.png",
+    "page": "Мак",
+    "last_plant_day": 22,
+    "pageid": 406
+   },
+   {
+    "name": "Подсолнух",
+    "multi": false,
+    "growth_days": 8,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 200,
+    "sell_price": 80,
+    "img": "04693c72c279_24px-Sunflower.png",
+    "page": "Подсолнух",
+    "last_plant_day": 21,
+    "pageid": 666
+   },
+   {
+    "name": "Пшеница",
+    "multi": false,
+    "growth_days": 4,
+    "regrow_days": null,
+    "max_harvests": 6,
+    "seed_price": 10,
+    "sell_price": 25,
+    "img": "30f74189add3_24px-Wheat.png",
+    "page": "Пшеница",
+    "last_plant_day": 25,
+    "pageid": 511
+   },
+   {
+    "name": "Редис",
+    "multi": false,
+    "growth_days": 6,
+    "regrow_days": null,
+    "max_harvests": 4,
+    "seed_price": 40,
+    "sell_price": 90,
+    "img": "2fc94095dbe2_24px-Radish.png",
+    "page": "Редис",
+    "last_plant_day": 23,
+    "pageid": 512
+   },
+   {
+    "name": "Жгучий перец",
+    "multi": true,
+    "growth_days": 5,
+    "regrow_days": 3,
+    "max_harvests": 8,
+    "seed_price": 40,
+    "sell_price": 40,
+    "img": "653c32853062_24px-Hot_Pepper.png",
+    "page": "Жгучий перец",
+    "last_plant_day": 24,
+    "pageid": 510
+   },
+   {
+    "name": "Кофейное зерно",
+    "multi": true,
+    "growth_days": 10,
+    "regrow_days": 2,
+    "max_harvests": 9,
+    "seed_price": 2500,
+    "sell_price": 15,
+    "img": "e15a1a1629e6_24px-Coffee_Bean.png",
+    "page": "Кофейное зерно",
+    "last_plant_day": 19,
+    "pageid": 698
+   },
+   {
+    "name": "Кукуруза",
+    "multi": true,
+    "growth_days": 14,
+    "regrow_days": 4,
+    "max_harvests": 4,
+    "seed_price": 150,
+    "sell_price": 50,
+    "img": "1f498beadada_24px-Corn.png",
+    "page": "Кукуруза",
+    "last_plant_day": 15,
+    "pageid": 516
+   },
+   {
+    "name": "Помидор",
+    "multi": true,
+    "growth_days": 11,
+    "regrow_days": 4,
+    "max_harvests": 5,
+    "seed_price": 50,
+    "sell_price": 60,
+    "img": "14a151b4b514_24px-Tomato.png",
+    "page": "Помидор",
+    "last_plant_day": 18,
+    "pageid": 506
+   },
+   {
+    "name": "Хмель",
+    "multi": true,
+    "growth_days": 11,
+    "regrow_days": 1,
+    "max_harvests": 17,
+    "seed_price": 60,
+    "sell_price": 25,
+    "img": "b4b8e9a94576_24px-Hops.png",
+    "page": "Хмель",
+    "last_plant_day": 18,
+    "pageid": 530
+   },
+   {
+    "name": "Черника",
+    "multi": true,
+    "growth_days": 13,
+    "regrow_days": 4,
+    "max_harvests": 4,
+    "seed_price": 80,
+    "sell_price": 50,
+    "img": "4b1a0023f599_24px-Blueberry.png",
+    "page": "Черника",
+    "last_plant_day": 16,
+    "pageid": 508
+   },
+   {
+    "name": "Сквош",
+    "multi": true,
+    "growth_days": 6,
+    "regrow_days": 3,
+    "max_harvests": 8,
+    "seed_price": null,
+    "sell_price": 45,
+    "img": "fd1d66c0cb77_24px-Summer_Squash.png",
+    "page": "Сквош",
+    "last_plant_day": 23,
+    "pageid": 2367
+   }
+  ],
+  "fall": [
+   {
+    "name": "Амарант",
+    "multi": false,
+    "growth_days": 7,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 70,
+    "sell_price": 150,
+    "img": "127818d4f8b0_24px-Amaranth.png",
+    "page": "Амарант",
+    "last_plant_day": 22,
+    "pageid": 528
+   },
+   {
+    "name": "Артишок",
+    "multi": false,
+    "growth_days": 8,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 30,
+    "sell_price": 160,
+    "img": "0c7462c47019_24px-Artichoke.png",
+    "page": "Артишок",
+    "last_plant_day": 21,
+    "from_year": 2,
+    "pageid": 518
+   },
+   {
+    "name": "Батат",
+    "multi": false,
+    "growth_days": 10,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 60,
+    "sell_price": 160,
+    "img": "651b88930264_24px-Yam.png",
+    "page": "Батат",
+    "last_plant_day": 19,
+    "pageid": 521
+   },
+   {
+    "name": "Бок-чой",
+    "multi": false,
+    "growth_days": 4,
+    "regrow_days": null,
+    "max_harvests": 6,
+    "seed_price": 50,
+    "sell_price": 80,
+    "img": "c05474f0be5d_24px-Bok_Choy.png",
+    "page": "Бок-чой",
+    "last_plant_day": 25,
+    "pageid": 520
+   },
+   {
+    "name": "Подсолнух",
+    "multi": false,
+    "growth_days": 8,
+    "regrow_days": null,
+    "max_harvests": 3,
+    "seed_price": 200,
+    "sell_price": 80,
+    "img": "04693c72c279_24px-Sunflower.png",
+    "page": "Подсолнух",
+    "last_plant_day": 21,
+    "pageid": 666
+   },
+   {
+    "name": "Пшеница",
+    "multi": false,
+    "growth_days": 4,
+    "regrow_days": null,
+    "max_harvests": 6,
+    "seed_price": 10,
+    "sell_price": 25,
+    "img": "30f74189add3_24px-Wheat.png",
+    "page": "Пшеница",
+    "last_plant_day": 25,
+    "pageid": 511
+   },
+   {
+    "name": "Свекла",
+    "multi": false,
+    "growth_days": 6,
+    "regrow_days": null,
+    "max_harvests": 4,
+    "seed_price": 20,
+    "sell_price": 100,
+    "img": "5cf1cc9a227c_24px-Beet.png",
+    "page": "Свекла",
+    "last_plant_day": 23,
+    "pageid": 526
+   },
+   {
+    "name": "Сказочная роза",
+    "multi": false,
+    "growth_days": 12,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 200,
+    "sell_price": 290,
+    "img": "d530d3ede61b_24px-Fairy_Rose.png",
+    "page": "Сказочная роза",
+    "last_plant_day": 17,
+    "pageid": 407
+   },
+   {
+    "name": "Сладкая самоцветинка",
+    "multi": false,
+    "growth_days": 24,
+    "regrow_days": null,
+    "max_harvests": 1,
+    "seed_price": 1000,
+    "sell_price": 3000,
+    "img": "4e79a19b6a70_24px-Sweet_Gem_Berry.png",
+    "page": "Сладкая самоцветинка",
+    "last_plant_day": 5,
+    "pageid": 934
+   },
+   {
+    "name": "Тыква",
+    "multi": false,
+    "growth_days": 13,
+    "regrow_days": null,
+    "max_harvests": 2,
+    "seed_price": 100,
+    "sell_price": 320,
+    "img": "3a91e0246bc4_24px-Pumpkin.png",
+    "page": "Тыква",
+    "last_plant_day": 16,
+    "pageid": 519
+   },
+   {
+    "name": "Баклажан",
+    "multi": true,
+    "growth_days": 5,
+    "regrow_days": 5,
+    "max_harvests": 5,
+    "seed_price": 20,
+    "sell_price": 60,
+    "img": "97c1b5d8b481_24px-Eggplant.png",
+    "page": "Баклажан",
+    "last_plant_day": 24,
+    "pageid": 517
+   },
+   {
+    "name": "Виноград",
+    "multi": true,
+    "growth_days": 10,
+    "regrow_days": 3,
+    "max_harvests": 6,
+    "seed_price": 60,
+    "sell_price": 80,
+    "img": "3ec3b17d8df0_24px-Grape.png",
+    "page": "Виноград",
+    "last_plant_day": 19,
+    "pageid": 621
+   },
+   {
+    "name": "Клюква",
+    "multi": true,
+    "growth_days": 7,
+    "regrow_days": 5,
+    "max_harvests": 5,
+    "seed_price": 240,
+    "sell_price": 75,
+    "img": "88d53c12b558_24px-Cranberries.png",
+    "page": "Клюква",
+    "last_plant_day": 22,
+    "pageid": 524
+   },
+   {
+    "name": "Кукуруза",
+    "multi": true,
+    "growth_days": 14,
+    "regrow_days": 4,
+    "max_harvests": 4,
+    "seed_price": 150,
+    "sell_price": 50,
+    "img": "1f498beadada_24px-Corn.png",
+    "page": "Кукуруза",
+    "last_plant_day": 15,
+    "pageid": 516
+   },
+   {
+    "name": "Брокколи",
+    "multi": true,
+    "growth_days": 8,
+    "regrow_days": 4,
+    "max_harvests": 5,
+    "seed_price": null,
+    "sell_price": 70,
+    "img": "c2ed6796db0b_24px-Broccoli.png",
+    "page": "Брокколи",
+    "last_plant_day": 21,
+    "pageid": 2369
+   }
+  ],
+  "winter": [
+   {
+    "name": "Снегодыня",
+    "multi": false,
+    "growth_days": 7,
+    "regrow_days": null,
+    "max_harvests": 60,
+    "seed_price": null,
+    "sell_price": 8,
+    "img": "a348f13b4d89_24px-Powdermelon.png",
+    "page": "Снегодыня",
+    "last_plant_day": 22,
+    "pageid": 2370
+   }
+  ]
+ }
+}

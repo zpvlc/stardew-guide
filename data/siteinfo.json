@@ -1,0 +1,144 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "general": {
+      "mainpage": "Stardew Valley Wiki",
+      "base": "https://ru.stardewvalleywiki.com/Stardew_Valley_Wiki",
+      "sitename": "Stardew Valley Wiki",
+      "logo": "//ru.stardewvalleywiki.com/mediawiki/resources/assets/change-your-logo.svg",
+      "generator": "MediaWiki 1.43.12",
+      "phpversion": "8.5.4",
+      "phpsapi": "fpm-fcgi",
+      "dbtype": "mysql",
+      "dbversion": "11.8.6-MariaDB-5ubuntu0.1 from Ubuntu",
+      "langconversion": "",
+      "linkconversion": "",
+      "titleconversion": "",
+      "linkprefixcharset": "",
+      "linkprefix": "",
+      "linktrail": "/^([a-zабвгдеёжзийклмнопрстуфхцчшщъыьэюя]+)(.*)$/sDu",
+      "legaltitlechars": " %!\"$&'()*,\\-.\\/0-9:;=?@A-Z\\\\^_`a-z~\\x80-\\xFF+",
+      "invalidusernamechars": "@:>=",
+      "fixarabicunicode": "",
+      "fixmalayalamunicode": "",
+      "case": "first-letter",
+      "lang": "ru",
+      "fallback": [
+        {
+          "code": "en"
+        }
+      ],
+      "fallback8bitEncoding": "windows-1251",
+      "writeapi": "",
+      "maxarticlesize": 2097152,
+      "timezone": "UTC",
+      "timeoffset": 0,
+      "articlepath": "/$1",
+      "scriptpath": "/mediawiki",
+      "script": "/mediawiki/index.php",
+      "variantarticlepath": false,
+      "server": "//ru.stardewvalleywiki.com",
+      "servername": "ru.stardewvalleywiki.com",
+      "wikiid": "ruwiki",
+      "time": "2026-12-11T09:25:26Z",
+      "maxuploadsize": 104857600,
+      "minuploadchunksize": 1024,
+      "galleryoptions": {
+        "imagesPerRow": 0,
+        "imageWidth": 120,
+        "imageHeight": 120,
+        "captionLength": "",
+        "showBytes": "",
+        "showDimensions": "",
+        "mode": "traditional"
+      },
+      "thumblimits": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300
+      ],
+      "imagelimits": [
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 640,
+          "height": 480
+        },
+        {
+          "width": 800,
+          "height": 600
+        },
+        {
+          "width": 1024,
+          "height": 768
+        },
+        {
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "width": 2560,
+          "height": 2048
+        }
+      ],
+      "favicon": "https://ru.stardewvalleywiki.com/mediawiki/images/en/9/96/Site-favicon.png",
+      "centralidlookupprovider": "local",
+      "allcentralidlookupproviders": [
+        "local"
+      ],
+      "interwikimagic": "",
+      "magiclinks": [],
+      "categorycollation": "uppercase",
+      "nofollowlinks": "",
+      "nofollownsexceptions": [],
+      "nofollowdomainexceptions": [
+        "mediawiki.org"
+      ],
+      "citeresponsivereferences": "",
+      "linter": {
+        "high": [
+          "deletable-table-tag",
+          "duplicate-ids",
+          "html5-misnesting",
+          "misc-tidy-replacement-issues",
+          "multiline-html-table-in-list",
+          "multiple-unclosed-formatting-tags",
+          "pwrap-bug-workaround",
+          "self-closed-tag",
+          "tidy-font-bug",
+          "tidy-whitespace-bug",
+          "unclosed-quotes-in-heading"
+        ],
+        "medium": [
+          "bogus-image-options",
+          "fostered",
+          "misnested-tag",
+          "multi-colon-escape",
+          "wikilink-in-extlink"
+        ],
+        "low": [
+          "missing-end-tag",
+          "missing-end-tag-in-heading",
+          "night-mode-unaware-background-color",
+          "obsolete-tag",
+          "stripped-tag"
+        ]
+      }
+    },
+    "statistics": {
+      "pages": 3125,
+      "articles": 1984,
+      "edits": 34533,
+      "images": 0,
+      "users": 23427,
+      "activeusers": 7,
+      "admins": 5,
+      "jobs": 0
+    }
+  }
+}
