@@ -140,11 +140,19 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="stylesheet" href="../templatestyles.css">
 <link rel="stylesheet" href="../style.css">
+<script>window.SV_BASE = '../';</script>
+<script src="../search-index.js" defer></script>
+<script src="../search.js" defer></script>
 <script src="../ui.js" defer></script>
 </head>
 <body>
 <header class="topbar">
   <a class="brand" href="../index.html"><img class="logo" src="../logo.png" alt=""> Stardew Guide</a>
+  <div class="searchbox">
+    <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+    <input id="sv-q" class="md-field" type="search" placeholder="Поиск: предмет, житель, страница…" autocomplete="off">
+    <div id="sv-results" class="results"></div>
+  </div>
 </header>
 <main class="article">
 <h1 class="pagetitle">{title}</h1>
@@ -251,7 +259,10 @@ q.addEventListener('input', () => {{
     search = [{"t": t, "p": pid, "i": icon} for t, pid, icon in entries]
     with open(os.path.join(DATA_DIR, "search_index.json"), "w", encoding="utf-8") as fh:
         json.dump(search, fh, ensure_ascii=False)
-    print(f"wrote {len(entries)} pages + all.html + search_index.json to {PREVIEW_DIR}")
+    # Shared copy for the top-bar search on every page (cached across pages).
+    with open(os.path.join(PREVIEW_DIR, "search-index.js"), "w", encoding="utf-8") as fh:
+        fh.write("window.SV_SEARCH = " + json.dumps(search, ensure_ascii=False) + ";\n")
+    print(f"wrote {len(entries)} pages + all.html + search_index.json + search-index.js to {PREVIEW_DIR}")
 
 
 if __name__ == "__main__":
