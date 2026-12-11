@@ -102,7 +102,10 @@ HTML = """<!DOCTYPE html>
   border: solid var(--md-on-primary); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .item img { width: 22px; height: 22px; object-fit: contain; flex: 0 0 auto; }
 .item span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item .ilink { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1 1 auto; color: inherit; text-decoration: none; }
+.item .ilink:hover span { color: var(--md-primary); text-decoration: underline; }
 .item.checked span { text-decoration: line-through; color: var(--md-on-surface-variant); }
+.bneed { font-size: 12px; color: var(--md-on-surface-variant); margin: -2px 0 8px; }
 </style>
 </head>
 <body>
@@ -278,17 +281,24 @@ function renderBundles(){
   if(!r) return;
   let total = 0, done = 0;
   const cards = r.bundles.map(b => {
+    const need = b.need || b.items.length;
     const items = b.items.map((it, i) => {
       const k = bkey(room, b.name, i), c = !!bstate[k];
+      const inner = (it.img ? `<img src="images/${it.img}" alt="">` : '')
+        + `<span>${esc(it.name)}</span>`;
+      const body = it.pid
+        ? `<a class="ilink" href="pages/${it.pid}.html">${inner}</a>`
+        : `<span class="ilink">${inner}</span>`;
       return `<label class="item ${c?'checked':''}" data-k="${esc(k)}">`
-        + `<input type="checkbox" ${c?'checked':''}>`
-        + (it.img ? `<img src="images/${it.img}" alt="">` : '')
-        + `<span>${esc(it.name)}</span></label>`;
+        + `<input type="checkbox" ${c?'checked':''}>${body}</label>`;
     }).join('');
     const bd = b.items.filter((_, i) => bstate[bkey(room, b.name, i)]).length;
-    total += b.items.length; done += bd;
-    return `<div class="bundle ${bd===b.items.length?'done':''}">`
-      + `<h4>${esc(b.name)} <span class="prog">${bd}/${b.items.length}</span></h4>${items}</div>`;
+    total += need; done += Math.min(bd, need);
+    const hint = need < b.items.length
+      ? `<div class="bneed">нужно собрать ${need} из ${b.items.length}</div>` : '';
+    return `<div class="bundle ${bd>=need?'done':''}">`
+      + `<h4>${esc(b.name)} <span class="prog">${Math.min(bd,need)}/${need}</span></h4>`
+      + hint + items + `</div>`;
   }).join('');
   document.getElementById('bundleGrid').innerHTML = cards;
   document.getElementById('bundleProgress').textContent = `собрано ${done} из ${total}`;

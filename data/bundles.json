@@ -5,143 +5,177 @@
    "bundles": [
     {
      "name": "Узелок весенних дикоросов",
+     "need": 4,
      "items": [
       {
        "name": "Дикий хрен",
-       "img": "b23d1e0118da_24px-Wild_Horseradish.png"
+       "img": "b23d1e0118da_24px-Wild_Horseradish.png",
+       "pid": 473
       },
       {
        "name": "Нарцисс",
-       "img": "1f19306f67c3_24px-Daffodil.png"
+       "img": "1f19306f67c3_24px-Daffodil.png",
+       "pid": 474
       },
       {
        "name": "Лук-порей",
-       "img": "06521865d256_24px-Leek.png"
+       "img": "06521865d256_24px-Leek.png",
+       "pid": 475
       },
       {
        "name": "Одуванчик",
-       "img": "16ece1645c5e_24px-Dandelion.png"
+       "img": "16ece1645c5e_24px-Dandelion.png",
+       "pid": 476
       }
      ]
     },
     {
      "name": "Узелок летних дикоросов",
+     "need": 3,
      "items": [
       {
        "name": "Виноград",
-       "img": "3ec3b17d8df0_24px-Grape.png"
+       "img": "3ec3b17d8df0_24px-Grape.png",
+       "pid": 621
       },
       {
        "name": "Острая ягода",
-       "img": "4392293c491a_24px-Spice_Berry.png"
+       "img": "4392293c491a_24px-Spice_Berry.png",
+       "pid": 549
       },
       {
        "name": "Душистый горошек",
-       "img": "5c103f6e7a1e_24px-Sweet_Pea.png"
+       "img": "5c103f6e7a1e_24px-Sweet_Pea.png",
+       "pid": 685
       }
      ]
     },
     {
      "name": "Узелок осенних дикоросов",
+     "need": 4,
      "items": [
       {
        "name": "Шампиньон",
-       "img": "5c488dda2ce5_24px-Common_Mushroom.png"
+       "img": "5c488dda2ce5_24px-Common_Mushroom.png",
+       "pid": 654
       },
       {
        "name": "Дикая слива",
-       "img": "82111fbf4acf_24px-Wild_Plum.png"
+       "img": "82111fbf4acf_24px-Wild_Plum.png",
+       "pid": 688
       },
       {
        "name": "Фундук",
-       "img": "4a56fe6d0693_24px-Hazelnut.png"
+       "img": "4a56fe6d0693_24px-Hazelnut.png",
+       "pid": 655
       },
       {
        "name": "Ежевика",
-       "img": "6b26fa0ffed3_24px-Blackberry.png"
+       "img": "6b26fa0ffed3_24px-Blackberry.png",
+       "pid": 683
       }
      ]
     },
     {
      "name": "Узелок зимних дикоросов",
+     "need": 4,
      "items": [
       {
        "name": "Зимний корень",
-       "img": "9ef31e90a524_24px-Winter_Root.png"
+       "img": "9ef31e90a524_24px-Winter_Root.png",
+       "pid": 661
       },
       {
        "name": "Кристальный фрукт",
-       "img": "a0cdd37f54a5_24px-Crystal_Fruit.png"
+       "img": "a0cdd37f54a5_24px-Crystal_Fruit.png",
+       "pid": 687
       },
       {
        "name": "Снежный батат",
-       "img": "49dc9e74c95a_24px-Snow_Yam.png"
+       "img": "49dc9e74c95a_24px-Snow_Yam.png",
+       "pid": 663
       },
       {
        "name": "Крокус",
-       "img": "b6b0936701ea_24px-Crocus.png"
+       "img": "b6b0936701ea_24px-Crocus.png",
+       "pid": 686
       }
      ]
     },
     {
      "name": "Строительный узелок",
+     "need": 4,
      "items": [
       {
        "name": "Древесина",
-       "img": "2cf62efe443c_24px-Wood.png"
+       "img": "2cf62efe443c_24px-Wood.png",
+       "pid": 263
       },
       {
        "name": "Древесина",
-       "img": "2cf62efe443c_24px-Wood.png"
+       "img": "2cf62efe443c_24px-Wood.png",
+       "pid": 263
       },
       {
        "name": "Камень",
-       "img": "bc5df376f8b2_24px-Stone.png"
+       "img": "bc5df376f8b2_24px-Stone.png",
+       "pid": 395
       },
       {
        "name": "Твердая древесина",
-       "img": "5ba05de2f4e7_24px-Hardwood.png"
+       "img": "5ba05de2f4e7_24px-Hardwood.png",
+       "pid": 453
       }
      ]
     },
     {
      "name": "Узелок заготовки экзотики",
+     "need": 5,
      "items": [
       {
        "name": "Кокос",
-       "img": "0d93291c6a5b_24px-Coconut.png"
+       "img": "0d93291c6a5b_24px-Coconut.png",
+       "pid": 479
       },
       {
        "name": "Плод кактуса",
-       "img": "64728e87ff91_24px-Cactus_Fruit.png"
+       "img": "64728e87ff91_24px-Cactus_Fruit.png",
+       "pid": 480
       },
       {
        "name": "Пещерная морковка",
-       "img": "fc265eef1201_24px-Cave_Carrot.png"
+       "img": "fc265eef1201_24px-Cave_Carrot.png",
+       "pid": 478
       },
       {
        "name": "Красный гриб",
-       "img": "6563189b6cf4_24px-Red_Mushroom.png"
+       "img": "6563189b6cf4_24px-Red_Mushroom.png",
+       "pid": 684
       },
       {
        "name": "Фиолетовый гриб",
-       "img": "1bf46ffcdccf_24px-Purple_Mushroom.png"
+       "img": "1bf46ffcdccf_24px-Purple_Mushroom.png",
+       "pid": 662
       },
       {
        "name": "Кленовый сироп",
-       "img": "941248b2a702_24px-Maple_Syrup.png"
+       "img": "941248b2a702_24px-Maple_Syrup.png",
+       "pid": 856
       },
       {
        "name": "Дубовая смола",
-       "img": "798d11fb0a0b_24px-Oak_Resin.png"
+       "img": "798d11fb0a0b_24px-Oak_Resin.png",
+       "pid": 855
       },
       {
        "name": "Сосновая смола",
-       "img": "7cf70b942bf6_24px-Pine_Tar.png"
+       "img": "7cf70b942bf6_24px-Pine_Tar.png",
+       "pid": 854
       },
       {
        "name": "Сморчок",
-       "img": "6e4a0e0c5932_24px-Morel.png"
+       "img": "6e4a0e0c5932_24px-Morel.png",
+       "pid": 507
       }
      ]
     }
@@ -152,146 +186,207 @@
    "bundles": [
     {
      "name": "Узелок весеннего урожая",
+     "need": 4,
      "items": [
       {
        "name": "Пастернак",
-       "img": "4827ffffb344_24px-Parsnip.png"
+       "img": "4827ffffb344_24px-Parsnip.png",
+       "pid": 477
       },
       {
        "name": "Зеленая фасоль",
-       "img": "a19490db020c_24px-Green_Bean.png"
+       "img": "a19490db020c_24px-Green_Bean.png",
+       "pid": 485
       },
       {
        "name": "Цветная капуста",
-       "img": "f8f145b3f2c0_24px-Cauliflower.png"
+       "img": "f8f145b3f2c0_24px-Cauliflower.png",
+       "pid": 486
       },
       {
        "name": "Картофель",
-       "img": "071c0ddfa4b4_24px-Potato.png"
+       "img": "071c0ddfa4b4_24px-Potato.png",
+       "pid": 489
       }
      ]
     },
     {
      "name": "Узелок летнего урожая",
+     "need": 4,
      "items": [
       {
        "name": "Помидор",
-       "img": "14a151b4b514_24px-Tomato.png"
+       "img": "14a151b4b514_24px-Tomato.png",
+       "pid": 506
       },
       {
        "name": "Жгучий перец",
-       "img": "653c32853062_24px-Hot_Pepper.png"
+       "img": "653c32853062_24px-Hot_Pepper.png",
+       "pid": 510
       },
       {
        "name": "Черника",
-       "img": "4b1a0023f599_24px-Blueberry.png"
+       "img": "4b1a0023f599_24px-Blueberry.png",
+       "pid": 508
       },
       {
        "name": "Дыня",
-       "img": "49e04023652b_24px-Melon.png"
+       "img": "49e04023652b_24px-Melon.png",
+       "pid": 505
       }
      ]
     },
     {
      "name": "Узелок осеннего урожая",
+     "need": 4,
      "items": [
       {
        "name": "Кукуруза",
-       "img": "1f498beadada_24px-Corn.png"
+       "img": "1f498beadada_24px-Corn.png",
+       "pid": 516
       },
       {
        "name": "Баклажан",
-       "img": "97c1b5d8b481_24px-Eggplant.png"
+       "img": "97c1b5d8b481_24px-Eggplant.png",
+       "pid": 517
       },
       {
        "name": "Тыква",
-       "img": "3a91e0246bc4_24px-Pumpkin.png"
+       "img": "3a91e0246bc4_24px-Pumpkin.png",
+       "pid": 519
       },
       {
        "name": "Батат",
-       "img": "651b88930264_24px-Yam.png"
+       "img": "651b88930264_24px-Yam.png",
+       "pid": 521
       }
      ]
     },
     {
      "name": "Животноводческий узелок",
+     "need": 5,
      "items": [
       {
        "name": "Бидон молока",
-       "img": "13e0e1d9413b_24px-Large_Milk_RU.png"
+       "img": "13e0e1d9413b_24px-Large_Milk_RU.png",
+       "pid": 484
       },
       {
        "name": "Большое яйцо",
-       "img": "7b4edace9524_24px-Large_Brown_Egg.png"
+       "img": "7b4edace9524_24px-Large_Brown_Egg.png",
+       "pid": 482
       },
       {
        "name": "Большое яйцо",
-       "img": "144419684b7b_24px-Large_Egg.png"
+       "img": "144419684b7b_24px-Large_Egg.png",
+       "pid": 482
       },
       {
        "name": "Бол. бутыль козьего молока",
-       "img": "7613b429ac87_24px-Large_Goat_Milk_RU.png"
+       "img": "7613b429ac87_24px-Large_Goat_Milk_RU.png",
+       "pid": 896
       },
       {
        "name": "Шерсть",
-       "img": "12009b0fb74c_24px-Wool.png"
+       "img": "12009b0fb74c_24px-Wool.png",
+       "pid": 615
       },
       {
        "name": "Утиное яйцо",
-       "img": "10813eb8352f_24px-Duck_Egg.png"
+       "img": "10813eb8352f_24px-Duck_Egg.png",
+       "pid": 744
       }
      ]
     },
     {
      "name": "Хозяйственный узелок",
+     "need": 6,
      "items": [
       {
        "name": "Трюфельное масло",
-       "img": "55d57ecce194_24px-Truffle_Oil.png"
+       "img": "55d57ecce194_24px-Truffle_Oil.png",
+       "pid": 853
       },
       {
        "name": "Ткань",
-       "img": "b823663701b4_24px-Cloth.png"
+       "img": "b823663701b4_24px-Cloth.png",
+       "pid": 899
       },
       {
        "name": "Козий сыр",
-       "img": "9a7f7c3958d2_24px-Goat_Cheese.png"
+       "img": "9a7f7c3958d2_24px-Goat_Cheese.png",
+       "pid": 712
       },
       {
        "name": "Сыр",
-       "img": "c9e67ecb08dd_24px-Cheese.png"
+       "img": "c9e67ecb08dd_24px-Cheese.png",
+       "pid": 711
       },
       {
        "name": "Мед",
-       "img": "81aa87ec5307_24px-Honey.png"
+       "img": "81aa87ec5307_24px-Honey.png",
+       "pid": 535
       },
       {
        "name": "Джем",
-       "img": "c1da82ef172c_24px-Jelly.png"
+       "img": "c1da82ef172c_24px-Jelly.png",
+       "pid": 536
       },
       {
        "name": "Яблоко",
-       "img": "dd0e523c03f6_24px-Apple.png"
+       "img": "dd0e523c03f6_24px-Apple.png",
+       "pid": 793
       },
       {
        "name": "Абрикос",
-       "img": "ac6a41acb463_24px-Apricot.png"
+       "img": "ac6a41acb463_24px-Apricot.png",
+       "pid": 789
       },
       {
        "name": "Апельсин",
-       "img": "4a98ab330e02_24px-Orange.png"
+       "img": "4a98ab330e02_24px-Orange.png",
+       "pid": 788
       },
       {
        "name": "Персик",
-       "img": "c4cde9b685ee_24px-Peach.png"
+       "img": "c4cde9b685ee_24px-Peach.png",
+       "pid": 792
       },
       {
        "name": "Гранат",
-       "img": "fe1845419553_24px-Pomegranate.png"
+       "img": "fe1845419553_24px-Pomegranate.png",
+       "pid": 791
       },
       {
        "name": "Вишня",
-       "img": "8179d1168ba4_24px-Cherry.png"
+       "img": "8179d1168ba4_24px-Cherry.png",
+       "pid": 790
+      }
+     ]
+    },
+    {
+     "name": "Узелок отборного урожая",
+     "need": 3,
+     "items": [
+      {
+       "name": "Пастернак",
+       "img": "4827ffffb344_24px-Parsnip.png",
+       "pid": 477
+      },
+      {
+       "name": "Дыня",
+       "img": "49e04023652b_24px-Melon.png",
+       "pid": 505
+      },
+      {
+       "name": "Тыква",
+       "img": "3a91e0246bc4_24px-Pumpkin.png",
+       "pid": 519
+      },
+      {
+       "name": "Кукуруза",
+       "img": "1f498beadada_24px-Corn.png",
+       "pid": 516
       }
      ]
     }
@@ -302,147 +397,182 @@
    "bundles": [
     {
      "name": "Речной узелок",
+     "need": 4,
      "items": [
       {
        "name": "Солнечник",
-       "img": "3f149d0ca65d_24px-Sunfish.png"
+       "img": "3f149d0ca65d_24px-Sunfish.png",
+       "pid": 570
       },
       {
        "name": "Сом",
-       "img": "97f407edeae1_24px-Catfish.png"
+       "img": "97f407edeae1_24px-Catfish.png",
+       "pid": 568
       },
       {
        "name": "Шэд",
-       "img": "72f757609c9b_24px-Shad.png"
+       "img": "72f757609c9b_24px-Shad.png",
+       "pid": 592
       },
       {
        "name": "Тигровая форель",
-       "img": "8ac62394095f_24px-Tiger_Trout.png"
+       "img": "8ac62394095f_24px-Tiger_Trout.png",
+       "pid": 587
       }
      ]
     },
     {
      "name": "Озерный узелок",
+     "need": 4,
      "items": [
       {
        "name": "Большеротый окунь",
-       "img": "54f6fe3658fe_24px-Largemouth_Bass.png"
+       "img": "54f6fe3658fe_24px-Largemouth_Bass.png",
+       "pid": 561
       },
       {
        "name": "Карп",
-       "img": "cda748911eb6_24px-Carp.png"
+       "img": "cda748911eb6_24px-Carp.png",
+       "pid": 567
       },
       {
        "name": "Сомик",
-       "img": "1bc80b8b618f_24px-Bullhead.png"
+       "img": "1bc80b8b618f_24px-Bullhead.png",
+       "pid": 588
       },
       {
        "name": "Осетр",
-       "img": "7b825b8118e2_24px-Sturgeon.png"
+       "img": "7b825b8118e2_24px-Sturgeon.png",
+       "pid": 586
       }
      ]
     },
     {
      "name": "Океанский узелок",
+     "need": 4,
      "items": [
       {
        "name": "Сардина",
-       "img": "0c6fda6d6994_24px-Sardine.png"
+       "img": "0c6fda6d6994_24px-Sardine.png",
+       "pid": 559
       },
       {
        "name": "Тунец",
-       "img": "154b691e66a6_24px-Tuna.png"
+       "img": "154b691e66a6_24px-Tuna.png",
+       "pid": 558
       },
       {
        "name": "Берикс",
-       "img": "3a19c13aa48a_24px-Red_Snapper.png"
+       "img": "3a19c13aa48a_24px-Red_Snapper.png",
+       "pid": 574
       },
       {
        "name": "Тиляпия",
-       "img": "8ea19de3183c_24px-Tilapia.png"
+       "img": "8ea19de3183c_24px-Tilapia.png",
+       "pid": 589
       }
      ]
     },
     {
      "name": "Узелок ночной рыбалки",
+     "need": 3,
      "items": [
       {
        "name": "Желтый судак",
-       "img": "e3ac13fad8d4_24px-Walleye.png"
+       "img": "e3ac13fad8d4_24px-Walleye.png",
+       "pid": 565
       },
       {
        "name": "Лещ",
-       "img": "320913999a95_24px-Bream.png"
+       "img": "320913999a95_24px-Bream.png",
+       "pid": 560
       },
       {
        "name": "Угорь",
-       "img": "c2fec4df0df7_24px-Eel.png"
+       "img": "c2fec4df0df7_24px-Eel.png",
+       "pid": 554
       }
      ]
     },
     {
      "name": "Краболовный узелок",
+     "need": 5,
      "items": [
       {
        "name": "Омар",
-       "img": "3141c305a108_24px-Lobster.png"
+       "img": "3141c305a108_24px-Lobster.png",
+       "pid": 627
       },
       {
        "name": "Рак",
-       "img": "6741339e9342_24px-Crayfish.png"
+       "img": "6741339e9342_24px-Crayfish.png",
+       "pid": 630
       },
       {
        "name": "Краб",
-       "img": "851e2d27b7c2_24px-Crab.png"
+       "img": "851e2d27b7c2_24px-Crab.png",
+       "pid": 625
       },
       {
        "name": "Сердцевидка",
-       "img": "0186c90a3729_24px-Cockle.png"
+       "img": "0186c90a3729_24px-Cockle.png",
+       "pid": 628
       },
       {
        "name": "Мидия",
-       "img": "4777b351344f_24px-Mussel.png"
+       "img": "4777b351344f_24px-Mussel.png",
+       "pid": 624
       },
       {
        "name": "Креветка",
-       "img": "dbfb771e24d6_24px-Shrimp.png"
+       "img": "dbfb771e24d6_24px-Shrimp.png",
+       "pid": 626
       },
       {
        "name": "Улитка",
-       "img": "9625e41d14ad_24px-Snail.png"
+       "img": "9625e41d14ad_24px-Snail.png",
+       "pid": 632
       },
       {
        "name": "Литорина",
-       "img": "81591c4f94f6_24px-Periwinkle.png"
+       "img": "81591c4f94f6_24px-Periwinkle.png",
+       "pid": 629
       },
       {
        "name": "Устрица",
-       "img": "e9d0e13510ac_24px-Oyster.png"
+       "img": "e9d0e13510ac_24px-Oyster.png",
+       "pid": 631
       },
       {
        "name": "Гребешок",
-       "img": "bebf539894d8_24px-Clam.png"
+       "img": "bebf539894d8_24px-Clam.png",
+       "pid": 540
       }
      ]
     },
     {
      "name": "Узелок особого улова",
+     "need": 4,
      "items": [
       {
        "name": "Иглобрюх",
-       "img": "d119ed329e89_24px-Pufferfish.png"
+       "img": "d119ed329e89_24px-Pufferfish.png",
+       "pid": 556
       },
       {
        "name": "Пятнистый криворот",
-       "img": "1d2f28276807_24px-Ghostfish.png"
+       "img": "1d2f28276807_24px-Ghostfish.png",
+       "pid": 578
       },
       {
        "name": "Песковник",
-       "img": "e25625f43067_24px-Sandfish.png"
+       "img": "e25625f43067_24px-Sandfish.png",
+       "pid": 584
       },
       {
        "name": "Лесоплюх",
-       "img": "e7c25056de38_24px-Woodskip.png"
+       "img": "e7c25056de38_24px-Woodskip.png",
+       "pid": 582
       }
      ]
     }
@@ -453,60 +583,74 @@
    "bundles": [
     {
      "name": "Кузнечный узелок",
+     "need": 3,
      "items": [
       {
        "name": "Медный слиток",
-       "img": "c6ccf79ed8c1_24px-Copper_Bar.png"
+       "img": "c6ccf79ed8c1_24px-Copper_Bar.png",
+       "pid": 468
       },
       {
        "name": "Железный слиток",
-       "img": "e193b34a651d_24px-Iron_Bar.png"
+       "img": "e193b34a651d_24px-Iron_Bar.png",
+       "pid": 469
       },
       {
        "name": "Золотой слиток",
-       "img": "03ad83249f7f_24px-Gold_Bar.png"
+       "img": "03ad83249f7f_24px-Gold_Bar.png",
+       "pid": 470
       }
      ]
     },
     {
      "name": "Геологический узелок",
+     "need": 4,
      "items": [
       {
        "name": "Кварц",
-       "img": "75f885623d8d_24px-Quartz.png"
+       "img": "75f885623d8d_24px-Quartz.png",
+       "pid": 689
       },
       {
        "name": "Земляной кристалл",
-       "img": "c1d28d68f80a_24px-Earth_Crystal.png"
+       "img": "c1d28d68f80a_24px-Earth_Crystal.png",
+       "pid": 691
       },
       {
        "name": "Замерзшая слеза",
-       "img": "dcbdfe73241a_24px-Frozen_Tear.png"
+       "img": "dcbdfe73241a_24px-Frozen_Tear.png",
+       "pid": 690
       },
       {
        "name": "Огненный кварц",
-       "img": "04f0f1e42d89_24px-Fire_Quartz.png"
+       "img": "04f0f1e42d89_24px-Fire_Quartz.png",
+       "pid": 738
       }
      ]
     },
     {
      "name": "Узелок приключенца",
+     "need": 2,
      "items": [
       {
        "name": "Слизь",
-       "img": "11861ae1f7b8_24px-Slime.png"
+       "img": "11861ae1f7b8_24px-Slime.png",
+       "pid": 911
       },
       {
        "name": "Крыло летучей мыши",
-       "img": "1ca1842ebe66_24px-Bat_Wing.png"
+       "img": "1ca1842ebe66_24px-Bat_Wing.png",
+       "pid": 912
       },
       {
        "name": "Солнечная эссенция",
-       "img": "6e917a0b9374_24px-Solar_Essence.png"
+       "img": "6e917a0b9374_24px-Solar_Essence.png",
+       "pid": 916
       },
       {
        "name": "Эссенция пустоты",
-       "img": "6a2992c8a6bd_24px-Void_Essence.png"
+       "img": "6a2992c8a6bd_24px-Void_Essence.png",
+       "pid": 917
       }
      ]
     }
@@ -517,118 +661,146 @@
    "bundles": [
     {
      "name": "Поварской узелок",
+     "need": 6,
      "items": [
       {
        "name": "Кленовый сироп",
-       "img": "941248b2a702_24px-Maple_Syrup.png"
+       "img": "941248b2a702_24px-Maple_Syrup.png",
+       "pid": 856
       },
       {
        "name": "Съедобный папоротник",
-       "img": "c7e6792de78d_24px-Fiddlehead_Fern.png"
+       "img": "c7e6792de78d_24px-Fiddlehead_Fern.png",
+       "pid": 509
       },
       {
        "name": "Трюфель",
-       "img": "6f72ada5314d_24px-Truffle.png"
+       "img": "6f72ada5314d_24px-Truffle.png",
+       "pid": 897
       },
       {
        "name": "Мак",
-       "img": "a8597559edf8_24px-Poppy.png"
+       "img": "a8597559edf8_24px-Poppy.png",
+       "pid": 406
       },
       {
        "name": "Суши-роллы",
-       "img": "0ac8b48f6444_24px-Maki_Roll.png"
+       "img": "0ac8b48f6444_24px-Maki_Roll.png",
+       "pid": 359
       },
       {
        "name": "Яичница",
-       "img": "a86f8f8aabdc_24px-Fried_Egg.png"
+       "img": "a86f8f8aabdc_24px-Fried_Egg.png",
+       "pid": 211
       }
      ]
     },
     {
      "name": "Красочный узелок",
+     "need": 6,
      "items": [
       {
        "name": "Красный гриб",
-       "img": "6563189b6cf4_24px-Red_Mushroom.png"
+       "img": "6563189b6cf4_24px-Red_Mushroom.png",
+       "pid": 684
       },
       {
        "name": "Морской еж",
-       "img": "9a96f35454eb_24px-Sea_Urchin.png"
+       "img": "9a96f35454eb_24px-Sea_Urchin.png",
+       "pid": 550
       },
       {
        "name": "Подсолнух",
-       "img": "04693c72c279_24px-Sunflower.png"
+       "img": "04693c72c279_24px-Sunflower.png",
+       "pid": 666
       },
       {
        "name": "Утиное перо",
-       "img": "9ab56a5c8d0a_24px-Duck_Feather.png"
+       "img": "9ab56a5c8d0a_24px-Duck_Feather.png",
+       "pid": 743
       },
       {
        "name": "Аквамарин",
-       "img": "79bf7324bd8c_24px-Aquamarine.png"
+       "img": "79bf7324bd8c_24px-Aquamarine.png",
+       "pid": 732
       },
       {
        "name": "Красная капуста",
-       "img": "976111576cdb_24px-Red_Cabbage.png"
+       "img": "976111576cdb_24px-Red_Cabbage.png",
+       "pid": 513
       }
      ]
     },
     {
      "name": "Исследовательский узелок",
+     "need": 4,
      "items": [
       {
        "name": "Фиолетовый гриб",
-       "img": "1bf46ffcdccf_24px-Purple_Mushroom.png"
+       "img": "1bf46ffcdccf_24px-Purple_Mushroom.png",
+       "pid": 662
       },
       {
        "name": "Раковина наутилуса",
-       "img": "3b67bd966158_24px-Nautilus_Shell.png"
+       "img": "3b67bd966158_24px-Nautilus_Shell.png",
+       "pid": 541
       },
       {
        "name": "Голавль",
-       "img": "317c95529021_24px-Chub.png"
+       "img": "317c95529021_24px-Chub.png",
+       "pid": 590
       },
       {
        "name": "Морозная жеода",
-       "img": "f497772118ff_24px-Frozen_Geode.png"
+       "img": "f497772118ff_24px-Frozen_Geode.png",
+       "pid": 497
       }
      ]
     },
     {
      "name": "Кормовой узелок",
+     "need": 3,
      "items": [
       {
        "name": "Пшеница",
-       "img": "30f74189add3_24px-Wheat.png"
+       "img": "30f74189add3_24px-Wheat.png",
+       "pid": 511
       },
       {
        "name": "Сено",
-       "img": "71f51f7fe685_24px-Hay.png"
+       "img": "71f51f7fe685_24px-Hay.png",
+       "pid": 2134
       },
       {
        "name": "Яблоко",
-       "img": "dd0e523c03f6_24px-Apple.png"
+       "img": "dd0e523c03f6_24px-Apple.png",
+       "pid": 793
       }
      ]
     },
     {
      "name": "Узелок волшебника",
+     "need": 4,
      "items": [
       {
        "name": "Дубовая смола",
-       "img": "798d11fb0a0b_24px-Oak_Resin.png"
+       "img": "798d11fb0a0b_24px-Oak_Resin.png",
+       "pid": 855
       },
       {
        "name": "Вино",
-       "img": "f16bc4c3c98d_24px-Wine.png"
+       "img": "f16bc4c3c98d_24px-Wine.png",
+       "pid": 538
       },
       {
        "name": "Кроличья лапка",
-       "img": "4f8b3d308a61_24px-Rabbit_s_Foot.png"
+       "img": "4f8b3d308a61_24px-Rabbit_s_Foot.png",
+       "pid": 742
       },
       {
        "name": "Гранат",
-       "img": "fe1845419553_24px-Pomegranate.png"
+       "img": "fe1845419553_24px-Pomegranate.png",
+       "pid": 791
       }
      ]
     }
@@ -639,37 +811,45 @@
    "bundles": [
     {
      "name": "2500 з.",
+     "need": 1,
      "items": [
       {
        "name": "2500 з.",
-       "img": "083e1828dac0_18px-Gold.png"
+       "img": "083e1828dac0_18px-Gold.png",
+       "pid": null
       }
      ]
     },
     {
      "name": "5000 з.",
+     "need": 1,
      "items": [
       {
        "name": "5000 з.",
-       "img": "083e1828dac0_18px-Gold.png"
+       "img": "083e1828dac0_18px-Gold.png",
+       "pid": null
       }
      ]
     },
     {
      "name": "10000 з.",
+     "need": 1,
      "items": [
       {
        "name": "10000 з.",
-       "img": "083e1828dac0_18px-Gold.png"
+       "img": "083e1828dac0_18px-Gold.png",
+       "pid": null
       }
      ]
     },
     {
      "name": "25000 з.",
+     "need": 1,
      "items": [
       {
        "name": "25000 з.",
-       "img": "083e1828dac0_18px-Gold.png"
+       "img": "083e1828dac0_18px-Gold.png",
+       "pid": null
       }
      ]
     }
