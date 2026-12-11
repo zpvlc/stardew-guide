@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 """Parse the Community Center bundles ("Узелки") page into data/bundles.json.
 
-Structure: each bundle is its own <table class="wikitable"> whose header <th>
-has an id (the bundle name).
-
-- required items are rows with a "nametemplate" (or, for a few bundles, a
-  ".parent" overlay with the crop + a quality icon);
-- the number of items you actually need = the count of Bundle_Slot.png icons;
-- each item keeps a link to its wiki page (resolved to a local pageid).
+Each bundle is a <table class="wikitable"> with a header <th id="...">. Items
+come in two layouts: a "nametemplate" link to the item, and (for quality/
+overlay bundles) a ".parent" div with the item icon + a quality badge. The
+number of items actually required is the count of Bundle_Slot.png icons.
 """
 import html as html_mod
 import json
@@ -19,13 +16,16 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 OUT_JSON = os.path.join(DATA_DIR, "bundles.json")
 
-HEAD_RE = re.compile(r"<h([23])[^>]*>(.*?)</h\1>", re.S)
-BLOCK_RE = re.compile(r"<h([23])[^>]*>.*?</h\1>|<table\b.*?</table>", re.S)
 IMG_RE = re.compile(r'<img[^>]+?src="([^"]+)"', re.IGNORECASE)
-LINK_RE = re.compile(r'<a\b[^>]*?href="([^"]+)"[^>]*>([^<]+)</a>')
+LINK_RE = re.compile(r"<a\b([^>]*)>([^<]+)</a>")
+HREF_RE = re.compile(r'href="([^"]+)"')
+TITLE_RE = re.compile(r'title="([^"]+)"')
 TAG_RE = re.compile(r"<[^>]+>")
+HEADING_RE = re.compile(r"<h([23])[^>]*>(.*?)</h\1>", re.S)
+HEADER_RE = re.compile(r'<th[^>]*\bid="[^"]*"[^>]*>(.*?)</th>', re.S)
 
 SKIP_PREFIXES = ("Файл:", "File:", "Категория:", "Category:", "Служебная:", "Special:")
+SKIP_ROOMS = {"Ассортимент странствующей торговки", "История"}
 
 
 def text_of(html):
@@ -74,27 +74,6 @@ def resolve_title(title, title2id, redirects):
     return title2id.get(title)
 
 
-def item_link(cell):
-    """Last wiki link in a cell that points to a real page (not a File:)."""
-    for href, name in reversed(LINK_RE.findall(cell)):
-        target = urllib.parse.unquote(href[1:] if href.startswith("/") else href)
-        if target.startswith(SKIP_PREFIXES):
-            continue
-        return target, html_mod.unescape(name).strip()
-    return None, None
-
-
-def item_of(cell, images, title2id, redirects):
-    target, name = item_link(cell)
-    if not name:
-        return None
-    img = None
-    m = IMG_RE.search(cell)
-    if m:
-        img = images.get(norm_url(m.group(1)))
-    return {"name": name, "img": img, "pid": resolve_title(target, title2id, redirects)}
-
-
 def enclosing_table(html, pos):
     """Balanced <table> enclosing the given position (handles nested tables)."""
     start = html.rfind("<table", 0, pos)
@@ -108,24 +87,61 @@ def enclosing_table(html, pos):
     return html[start:]
 
 
-def items_from_overlay(block, images, title2id, redirects):
-    """Items rendered as .parent overlays (crop + quality icon)."""
-    items = []
-    for chunk in re.split(r'class="parent"', block)[1:]:
-        im = re.search(r'class="backimage".*?<img[^>]+?src="([^"]+)"', chunk[:1000], re.S)
-        lm = re.search(r'<a\b[^>]*?href="([^"]+)"[^>]*>([^<]+)</a>', chunk)
-        if not lm:
+def first_link(text, title2id, redirects):
+    """First link to a real page; prefer its title attribute (full name)."""
+    for m in LINK_RE.finditer(text):
+        attrs, label = m.group(1), m.group(2)
+        hm = HREF_RE.search(attrs)
+        if not hm:
             continue
-        target = urllib.parse.unquote(lm.group(1).lstrip("/"))
+        target = urllib.parse.unquote(hm.group(1).lstrip("/"))
         if target.startswith(SKIP_PREFIXES):
             continue
-        name = html_mod.unescape(lm.group(2)).strip()
-        img = images.get(norm_url(im.group(1))) if im else None
-        items.append({"name": name, "img": img, "pid": resolve_title(target, title2id, redirects)})
-    return items
+        tm = TITLE_RE.search(attrs)
+        name = html_mod.unescape(tm.group(1) if tm else label).strip()
+        return {"name": name, "pid": resolve_title(target, title2id, redirects)}
+    return None
 
 
-SKIP_ROOMS = {"Ассортимент странствующей торговки", "История"}
+def nametemplate_items(block, images, title2id, redirects):
+    """Items written as a nametemplate link (skips reward rows)."""
+    out = []
+    for m in re.finditer(r'class="nametemplate[^"]*"', block):
+        rstart = block.rfind("<tr", 0, m.start())
+        rend = block.find("</tr>", m.start())
+        if rstart >= 0 and "Награда" in text_of(block[rstart:rend if rend > 0 else len(block)]):
+            continue
+        window = block[m.start():m.start() + 1500]
+        item = first_link(window, title2id, redirects)
+        if not item:
+            continue
+        im = IMG_RE.search(window)
+        item["img"] = images.get(norm_url(im.group(1))) if im else None
+        out.append((m.start(), item))
+    return out
+
+
+def overlay_items(block, images, title2id, redirects):
+    """Items written as a .parent overlay (item icon + quality badge)."""
+    out = []
+    for m in re.finditer(r'class="parent"', block):
+        chunk = block[m.start():m.start() + 1500]
+        item = first_link(chunk, title2id, redirects)
+        if not item:
+            continue
+        im = re.search(r'class="backimage".*?<img[^>]+?src="([^"]+)"', chunk, re.S) or IMG_RE.search(chunk)
+        item["img"] = images.get(norm_url(im.group(1))) if im else None
+        out.append((m.start(), item))
+    return out
+
+
+def items_of(block, images, title2id, redirects):
+    collected = nametemplate_items(block, images, title2id, redirects) \
+        + overlay_items(block, images, title2id, redirects)
+    collected.sort(key=lambda x: x[0])
+    # Keep every listed entry: bundles may legitimately repeat an item
+    # (e.g. two stacks of Wood, brown + white eggs).
+    return [item for _, item in collected]
 
 
 def main():
@@ -143,76 +159,38 @@ def main():
     with open(os.path.join(DATA_DIR, "html", f"{page['pageid']}.html"), encoding="utf-8") as fh:
         html = re.sub(r"<style[^>]*>.*?</style>", "", fh.read(), flags=re.S)
 
-    rooms = []
-    room = None
-    for m in BLOCK_RE.finditer(html):
-        block = m.group(0)
-        if block.startswith("<h"):
-            title = text_of(HEAD_RE.search(block).group(2))
-            if title in SKIP_ROOMS:
-                room = None
-                continue
-            room = {"name": title, "bundles": []}
-            rooms.append(room)
-            continue
-        if room is None:
-            continue
-        header = re.search(r'<th[^>]*\bid="[^"]*"[^>]*>(.*?)</th>', block, re.S)
-        if not header:
-            continue  # not a bundle table
-        need = block.count("Bundle_Slot.png")  # number of items required
-        items = []
-        for row in re.findall(r"<tr\b.*?</tr>", block, re.S):
-            if "Награда" in text_of(row):
-                continue  # reward row, not a required item
-            cell = next((c for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
-                         if "nametemplate" in c), None)
-            if cell is not None:
-                item = item_of(cell, images, title2id, redirects)
-                if item:
-                    items.append(item)
-        name = text_of(header.group(1))
-        if not items and room["name"] == "Сейф":
-            items = [{"name": name, "img": find_by_suffix(images, "18px-Gold.png"), "pid": None}]
-        need = need or len(items)
-        need = min(need, len(items)) or len(items)
-        room["bundles"].append({"name": name, "need": need, "items": items})
+    headings = [(m.start(), text_of(m.group(2))) for m in HEADING_RE.finditer(html)]
 
-    # Merge duplicate room sections and drop empties.
+    def room_for(pos):
+        name = None
+        for p, t in headings:
+            if p < pos:
+                name = t
+            else:
+                break
+        return name
+
     merged = {}
     order = []
-    for r in rooms:
-        if r["name"] not in merged:
-            merged[r["name"]] = {"name": r["name"], "bundles": []}
-            order.append(r["name"])
-        for b in r["bundles"]:
-            if b["items"]:
-                b["need"] = min(b.get("need", len(b["items"])), len(b["items"]))
-                merged[r["name"]]["bundles"].append(b)
-
-    # Tables with nested per-item tables are truncated by the simple block
-    # regex above; retry them with a balanced parse + overlay item layout.
-    present = {b["name"] for r in merged.values() for b in r["bundles"]}
-    h3s = [(m.start(), text_of(m.group(1)))
-           for m in re.finditer(r"<h3[^>]*>(.*?)</h3>", html, re.S)]
-    for m in re.finditer(r'<th[^>]*\bid="[^"]*"[^>]*>(.*?)</th>', html, re.S):
+    for m in HEADER_RE.finditer(html):
         name = text_of(m.group(1))
-        if name in present:
+        room = room_for(m.start())
+        if room is None or room in SKIP_ROOMS:
             continue
         block = enclosing_table(html, m.start())
         need = block.count("Bundle_Slot.png")
-        if not need:
+        items = items_of(block, images, title2id, redirects)
+        if not items and room == "Сейф":
+            items = [{"name": name, "img": find_by_suffix(images, "18px-Gold.png"), "pid": None}]
+        if not items:
             continue
-        items = items_from_overlay(block, images, title2id, redirects)
-        if not items or len(items) < need:
-            continue  # can't parse reliably -> leave it out
-        room_name = next((t for p, t in reversed(h3s) if p < m.start()), None)
-        if room_name not in merged:
-            continue
-        merged[room_name]["bundles"].append({"name": name, "need": need, "items": items})
-        present.add(name)
+        need = min(need or len(items), len(items)) or len(items)
+        if room not in merged:
+            merged[room] = {"name": room, "bundles": []}
+            order.append(room)
+        merged[room]["bundles"].append({"name": name, "need": need, "items": items})
 
-    out_rooms = [merged[n] for n in order if merged[n]["bundles"]]
+    out_rooms = [merged[n] for n in order]
 
     with open(OUT_JSON, "w", encoding="utf-8") as fh:
         json.dump({"rooms": out_rooms}, fh, ensure_ascii=False, indent=1)
